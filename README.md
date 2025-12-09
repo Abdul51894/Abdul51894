@@ -19,6 +19,8 @@
 📫 How to reach me: <b>abdulwaheedkhan.dev@gmail.com</b> <br><br>
 ⚡ Fun fact: <b>I love building scalable backend systems & solving real-world coding challenges!</b>
 
+Hire Me: [Resume](AbdulWaheed.pdf)
+
 
 ---
 
